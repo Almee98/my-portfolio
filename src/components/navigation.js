@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import { LinkedinIcon } from '../widgets/linkedin';
 import { GithubIcon } from '../widgets/github';
@@ -15,21 +16,33 @@ export default function Navigation() {
     { label: "Open Source", id: "open-source" },
   ];
 
+  // declaring a router to help navigate to different sections of the page
+  const router = useRouter();
+
   const [activeId, setActiveId] = useState("about");
   // useEffect(() => {
   //   const hash = window.location.hash.replace('#', '');
   //   setActiveId(hash || "about");
   // }, []);
 
+  /**
+   * Navigate to a homepage section.
+   * @param {string} id - The section element ID.
+  */
+
   const handleNavigate = (id) => {
     // const container = document.querySelector('#content');
     // if (!container) return;
     const target = document.querySelector(`#${id}`);
+
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.scrollIntoView({ 
+        behavior: 'smooth',
+        block: 'start'
+      });
     } 
     else {
-      window.location.hash = id;
+      router.push(`/#${id}`);
     }
   };
 

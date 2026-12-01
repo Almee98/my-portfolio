@@ -3,7 +3,7 @@ import Tech from "./tech";
 
 export default function Experience({ company, role, description, link, techStack, timePeriod }) {
     return (
-      <div className="relative group grid sm:grid-cols-8 sm:gap-8 md:gap-4 mb-12 px-4 py-4 transition-all duration-300 group-hover/exp:opacity-40 hover:!opacity-100 hover:[&_h3]:text-[#5CEAD4] hover:[&_p]:text-white w-full md:w-full lg:w-auto">
+      <div className="relative group grid sm:grid-cols-8 sm:gap-8 md:gap-4 mb-12 px-4 py-4 transition-all duration-300 group-hover/exp:opacity-40 hover:opacity-100! hover:[&_h3]:text-[#5CEAD4] hover:[&_p]:text-white w-full md:w-full lg:w-auto">
       {/* <div className="group relative grid pb-1 transition-all sm:grid-cols-8 sm:gap-8 md:gap-4 lg:hover:!opacity-100 lg:group-hover/list:opacity-50"> */}
         {link ? (
           <a

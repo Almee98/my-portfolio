@@ -1,7 +1,12 @@
 {
   "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true,
+    "jsx": "preserve",
     "paths": {
       "@/*": ["./src/*"]
     }
   },
+  "include": ["src/**/*.js", "src/**/*.jsx"]
 }

@@ -30,11 +30,10 @@ export default function OpenSourcePageClient() {
     return ["all", ...options];
   }, [availableRepos, filterOrg]);
 
-  useEffect(() => {
-    if (!repoOptions.includes(filterRepo)) {
-      setFilterRepo("all");
-    }
-  }, [repoOptions, filterRepo]);
+  function handleOrgChange(event) {
+    setFilterOrg(event.target.value);
+    setFilterRepo("all");
+  }
 
   function handleClearFilters() {
     setDays(90);
@@ -76,7 +75,7 @@ export default function OpenSourcePageClient() {
           <select
             className="mt-2 block w-full rounded-md border border-white/10 bg-transparent px-3 py-2 text-sm text-slate-200"
             value={filterOrg}
-            onChange={(event) => setFilterOrg(event.target.value)}
+            onChange={handleOrgChange}
           >
             <option value="all">All orgs</option>
             {availableOrgs.map((org) => (
