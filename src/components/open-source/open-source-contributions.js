@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { ArrowRight } from "../widgets/arrow-right";
+import { ArrowRight } from "../../widgets/arrow-right";
 
 function formatDate(dateString) {
   if (!dateString) return "";

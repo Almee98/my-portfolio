@@ -2,19 +2,19 @@ export default function About() {
     return (
         <div>
             <p className="opacity-50 mb-4">
-                I’m a software engineer who enjoys building reliable, user-focused applications and working across the stack to turn ideas into shipped features. I’m especially interested in problems that sit at the intersection of frontend experience, backend logic, and system design.
+                I’m a software engineer who enjoys turning ideas into working products, solving problems across the stack, and taking on challenges that push me outside my comfort zone.
             </p>
             <p className="opacity-50 mb-4">
-                Recently, I’ve been working on TutorsTap, a mentorship platform that connects learners with industry professionals. My work spans frontend development, backend APIs, cloud infrastructure, and automated testing, with a strong focus on building features that are maintainable, scalable, and grounded in real user needs.
+                At <strong>TutorsTap</strong>, I’ve worked across engineering and product, from building features and improving infrastructure to making product decisions and helping grow the platform from <strong>0 to 500 users</strong>. I enjoy understanding the bigger picture, not just the code I’m writing.
             </p>
             <p className="opacity-50 mb-4">
-                I also contribute to open-source projects such as WeVote and FreeCodeCamp, where I collaborate with distributed teams to improve UI behavior, accessibility, and application reliability. I value clear communication, thoughtful code reviews, and learning from real-world production systems.
+                I also contribute to open-source projects like <strong>WeVote</strong> and <strong>freeCodeCamp</strong>, collaborating with distributed teams to improve applications and learn from other engineers.
             </p>
             <p className="opacity-50 mb-4">
-                Outside of engineering, I’ve held leadership and coordination roles that involved supporting teams, organizing work, and creating environments where people can do their best work. I bring that same sense of ownership and accountability into my engineering work.
+                Beyond building software, I enjoy sharing what I’ve learned through speaking engagements with communities like <strong>Plan She, AI After 5, Women Techmakers, Women in AI, and Technovation</strong>. I enjoy conversations about technology, career growth, and the lessons we learn along the way.
             </p>
             <p className="opacity-50 mb-4">
-                I’m always looking to grow as an engineer and take on meaningful challenges, whether that’s improving an existing system, contributing to open source, or building new products from the ground up.
+                Outside of coding, I enjoy reading and experimenting with ways to stay focused and organized. The <strong>Pomodoro technique</strong> has become an essential part of my routine, and I’m always looking for good books on introversion, productivity, and personal growth. If you have a recommendation, I’d love to hear it!
             </p>
         </div>
     );

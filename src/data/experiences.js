@@ -25,7 +25,7 @@ const experiences = [
   },
   {
     company: "Eli Software",
-    role: "Volunteer Software Engineer",
+    role: "Software Engineer",
     description: "Contributed to the development of an educational game designed to help children learn math through interactive gameplay. Worked within a collaborative game development team and implemented the scoring system, translating game rules and puzzle outcomes into clear, consistent scoring logic. Focused on integrating gameplay mechanics with learning objectives while maintaining code clarity and reliability.",
     link: "",
     techStack: ["Python", "Panda3D"],

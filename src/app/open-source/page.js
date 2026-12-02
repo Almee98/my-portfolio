@@ -1,5 +1,5 @@
 import Link from "next/link";
-import OpenSourcePageClient from "@/components/open-source-page-client";
+import OpenSourcePageClient from "@/components/open-source/open-source-page-client";
 import { ArrowLeft } from "@/widgets/arrow-left";
 
 export default function OpenSourcePage() {
